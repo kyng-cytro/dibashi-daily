@@ -11,6 +11,41 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Fingerdrum Online",
+    image: {
+      src: "/images/projects/fingerdrum.png",
+      alt: "Fingerdrum Online",
+    },
+    description:
+      "Learn finger drumming, one groove at a time. Short lessons on the pad you already own (MIDI controller, computer keyboard or touch) with feedback on every hit. A branching lesson path with checkpoints, tempo ladders, songs with chops, a playground, custom 64-pad kits with a community review flow, and Pro plans.",
+    link: "https://fingerdrum.online",
+    techStack:
+      "Nuxt.js, Vue.js, TypeScript, Hono.js, Prisma, PostgreSQL, Redis, Web Audio, Web MIDI, Turborepo",
+  },
+  {
+    title: "Refine",
+    image: {
+      src: "/images/projects/refine.png",
+      alt: "Refine",
+    },
+    description:
+      "An unintrusive, self-hosted text refinement tool. Select text anywhere on your desktop or Android phone, press Refine, and it's rewritten in place by the LLM and tone of your choice, using your own API keys on your own server. No subscriptions, no shared infrastructure.",
+    link: "https://github.com/kyng-cytro/refine",
+    techStack:
+      "Bun, Hono.js, React, Electron, Expo, React Native, Drizzle, Zod, Docker",
+  },
+  {
+    title: "StreamDock",
+    image: {
+      src: "/images/projects/streamdock.png",
+      alt: "StreamDock",
+    },
+    description:
+      "A cross-platform, telemetry-free replacement for Mirabox's Stream Dock software. A headless daemon owns the hardware, paints the keys and runs bound actions (volume, media, shortcuts, launchers, MIDI) with no window open, exposed over a public WebSocket JSON-RPC API. New devices are a JSON file, not a code change.",
+    techStack:
+      "Bun, TypeScript, Electron, React, bun:ffi, HIDAPI, WebSockets, Zod",
+  },
+  {
     title: "Cy TTY",
     image: {
       src: "/images/projects/cy-tty.png",
@@ -56,18 +91,6 @@ export const projects: Project[] = [
       "A Chrome extension that brings full control to YouTube Music. Customize keyboard shortcuts, route audio to any device, view a now-playing widget, and control playback remotely from another device via secure QR pairing.",
     link: "https://github.com/kyng-cytro/over-tune",
     techStack: "Vue.js, TypeScript, Tailwind CSS, Vite, Supabase, CRXJS",
-  },
-  {
-    title: "Super Win League (SWL)",
-    image: {
-      src: "/images/projects/swl.png",
-      alt: "Super Win League (SWL)",
-    },
-    description:
-      "Play Smart, Win Live. A real-time competitive trivia platform with live session orchestration, dynamic leaderboards, and daily competitions. Reached 1,000+ active users in its first week with ~2,000 daily gameplay sessions.",
-    link: "https://swl.live",
-    techStack:
-      "TypeScript, Hono.js, Nuxt.js, Bullmq, Redis, PostgreSQL, Docker",
   },
   {
     title: "Torrista",
