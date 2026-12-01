@@ -33,11 +33,12 @@ export function AboutSection() {
                 <p className="text-sm md:text-base leading-relaxed">
                   <span className="font-bold text-xl">J</span>ohn U. Dibashi is
                   a Full-Stack Product Engineer with 6+ years building and
-                  scaling user-facing platforms across education, tourism, and
-                  gaming. He ships features end-to-end — from API design and
-                  database modeling to frontend UX and performance optimization
-                  — with a strong focus on rapid iteration, product metrics, and
-                  scalable architecture.
+                  scaling user-facing platforms across mobility, energy,
+                  tourism, education, and gaming. He ships features end-to-end
+                  — from API design and database modeling to third-party
+                  integrations, data migrations, and frontend UX — with a strong
+                  focus on rapid iteration, product metrics, and scalable
+                  architecture.
                 </p>
               </div>
             </div>
@@ -62,19 +63,22 @@ export function AboutSection() {
               </div>
               <div>
                 <h4 className="font-bold">Frameworks & Libraries:</h4>
-                <p>Node.js, Nuxt.js, Vue.js, Hono.js, Express.js, React Native, Flutter, Zod</p>
+                <p>Node.js, Bun, Hono.js, Nuxt.js, Vue.js, Express.js, React Native, Flutter, Prisma, Drizzle, Zod</p>
               </div>
               <div>
                 <h4 className="font-bold">Technologies & Tools:</h4>
                 <p>
-                  MySQL, PostgreSQL, Docker, Git, GitHub, Linux, Postman, Neovim
+                  PostgreSQL, MySQL, Redis, InfluxDB, Kafka, BullMQ, Docker,
+                  Kubernetes, AWS, Azure, Hetzner, GitHub Actions, Sentry,
+                  PostHog, Grafana, Linux, Neovim
                 </p>
               </div>
               <div>
                 <h4 className="font-bold">Specializations:</h4>
                 <p>
-                  SEO Optimization, RESTful APIs, Responsive Design, Web
-                  Performance, Cross-platform Mobile Development
+                  RESTful APIs, Real-time Systems, Third-party Integrations,
+                  Data Migrations, Web Performance & SEO, Cross-platform Mobile
+                  Development
                 </p>
               </div>
             </div>

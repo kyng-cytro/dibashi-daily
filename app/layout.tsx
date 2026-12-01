@@ -7,17 +7,17 @@ import "./globals.css";
 import { PostHogProvider } from "../components/PostHogProvider";
 
 export const metadata: Metadata = {
-  title: "John U. Dibashi - Full-Stack Developer",
-  description: "TypeScript • Nuxt • STEM Advocate",
-  keywords: "TypeScript, Full-Stack, Developer",
+  title: "John U. Dibashi - Full-Stack Product Engineer",
+  description: "Full-Stack Product Engineer | Node.js • TypeScript • Nuxt",
+  keywords: "TypeScript, Node.js, Nuxt, Hono, Full-Stack, Product Engineer, Lagos",
   icons: {
     icon: "/images/logo.png",
   },
   openGraph: {
     type: "website",
     url: "https://cytro.com.ng",
-    title: "John U. Dibashi - Full-Stack Developer",
-    description: "TypeScript • Nuxt • STEM Advocate",
+    title: "John U. Dibashi - Full-Stack Product Engineer",
+    description: "Full-Stack Product Engineer | Node.js • TypeScript • Nuxt",
     images: [
       {
         url: "https://cytro.com.ng/images/logo.png",

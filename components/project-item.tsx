@@ -24,7 +24,7 @@ export function ProjectItem({
           height={200}
           src={image.src}
           alt={image.alt}
-          className="w-full h-32 object-cover border boder-muted-foreground"
+          className="w-full h-32 object-cover border border-muted-foreground"
         />
       </div>
       <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-3 gap-2">

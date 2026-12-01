@@ -48,7 +48,7 @@ export function ContactSection() {
                 height={200}
                 alt="Contact"
                 src="/images/contact.png"
-                className="w-full h-32 object-cover border boder-muted-foreground"
+                className="w-full h-32 object-cover border border-muted-foreground"
               />
             </div>
             <p className="text-sm leading-relaxed mb-4">
@@ -100,7 +100,7 @@ export function ContactSection() {
             <div className="text-xs space-y-2">
               <p>
                 <span className="font-bold">Response Time:</span> Usually within
-                5 mintues
+                5 minutes
               </p>
               <p>
                 <span className="font-bold">Time Zone:</span> West Africa Time
